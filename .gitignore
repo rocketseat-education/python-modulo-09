@@ -1,0 +1,64 @@
+# ===== Python: cache e artefatos de build =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Ambientes virtuais =====
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# ===== Variáveis de ambiente e segredos =====
+.env
+.env.*
+*.env
+!.env.example
+docker.env
+.secrets
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+credentials.json
+service-account*.json
+
+# ===== Docker (overrides locais) =====
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# ===== Bancos de dados locais =====
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+# Banco usado pelo projeto: deve continuar versionado
+!storage.db
+
+# ===== Testes e cobertura =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Logs =====
+*.log
+
+# ===== Editores e sistema operacional =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
